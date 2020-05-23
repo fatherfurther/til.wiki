@@ -6,6 +6,7 @@
   * [[npm]]  
 * Language  
   * [[JavaScript]]  
+  * [[TypeScript]]  
   * [[Markdown]]  
 * OS&MW  
   * [[Ubuntu]]  
@@ -15,4 +16,6 @@
   * [[AWS]]  
 * Tool  
   * [[VSCode]]  
+  * [[ESLint]]  
+  * [[webpack]]  
   
